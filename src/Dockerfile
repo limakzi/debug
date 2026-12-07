@@ -1,4 +1,4 @@
-FROM alpine:3.24.3
+FROM alpine:3.25.0
 
 LABEL org.opencontainers.image.authors="Kamil Zabielski <50334623+limakzi@users.noreply.github.com>" \
   org.opencontainers.image.base.name="docker.io/library/alpine:3.24.3"
